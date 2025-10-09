@@ -10,7 +10,7 @@ ENV JMETER_VERSION="5.6.3" \
     JMETER_BIN="/opt/apache/apache-jmeter-5.6.3/bin" \
     JMETER_CMD_RUNNER_VERSION="2.3" \
     JMETER_PLUGIN_MANAGER_VERSION="1.9" \
-    JMETER_PLUGIN_INSTALL_LIST="jpgc-udp,jpgc-graphs-basic" \
+    JMETER_PLUGIN_INSTALL_LIST="jpgc-udp,jpgc-graphs-basic,jpgc-casutg" \
     PATH="$PATH:/opt/apache/apache-jmeter-5.6.3/bin"
 
 # Copy scripts
