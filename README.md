@@ -27,6 +27,11 @@ Following are the prerequisites for this GitHub Action:
 * `results-file`
   * Optional
   * If you want your result to have a different extension than jtl such as `.csv` default value `result.jtl`.
+* `plugins`
+  * Optional
+  * Comma-separated [JMeter plugins](https://jmeter-plugins.org/) to install before the test, e.g. `jpgc-casutg,bzm-parallel=0.11`
+
+PerfAction runs on the [`qainsights/jmeter:5.6.3-plugins`](https://hub.docker.com/r/qainsights/jmeter) image (Apache JMeter 5.6.3 on Java 21). It already includes `jpgc-udp`, `jpgc-standard`, `jpgc-graphs-basic`, `jpgc-graphs-additional`, `bzm-parallel` and `bzm-random-csv`. The step fails when JMeter exits with an error.
 
 ## 👇 Usage
 
@@ -39,7 +44,7 @@ Following are the prerequisites for this GitHub Action:
     test-plan-path: ./TestPlans/S01_SimpleExample/S01_SimpleExample.jmx
     args: ""
 - name: Upload Results
-  uses: actions/upload-artifact@v3
+  uses: actions/upload-artifact@v4
   with:
     name: jmeter-results
     path: result.jtl
@@ -56,7 +61,7 @@ Following are the prerequisites for this GitHub Action:
     args: "-H my.proxy.server -P 8000"
     
 - name: Upload Results
-  uses: actions/upload-artifact@v3
+  uses: actions/upload-artifact@v4
   with:
     name: jmeter-results
     path: result.jtl
@@ -77,14 +82,14 @@ Please make sure that you create a directory where you want to generate HTML rep
     args: "-e -o ./reports/html/"
     
 - name: Upload Results
-  uses: actions/upload-artifact@v3
+  uses: actions/upload-artifact@v4
   with:
     name: jmeter-results
     path: result.jtl
     if-no-files-found: error
 
 - name: Upload HTML Reports
-  uses: actions/upload-artifact@v3
+  uses: actions/upload-artifact@v4
   with:
     name: jmeter-html-reports
     path: reports

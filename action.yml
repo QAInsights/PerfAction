@@ -18,6 +18,10 @@ inputs:
   args:
     required: false
     description: Optional arguments. For more details https://jmeter.apache.org/usermanual/get-started.html#non_gui
+  plugins:
+    required: false
+    description: Comma-separated JMeter plugins to install before the test, e.g. jpgc-casutg,bzm-parallel=0.11
+    default: ""
 
 runs:
   using: 'docker'
