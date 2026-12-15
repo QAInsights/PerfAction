@@ -8,6 +8,8 @@
 
 This GitHub Action helps to automate performance testing using [Apache JMeter](https://jmeter.apache.org/) and its [plugins](https://jmeter-plugins.org/). 
 
+Authoring a test plan before running it in CI? Try [Feather Wand Free](https://jmeter.ai/feather-wand-free/), a JMeter AI agent plugin that's free to start with no API key. See [Feather Wand on GitHub](https://github.com/QAInsights/jmeter-ai) for installation and docs.
+
 PerfAction also featured in `LoadTestWorld 2021` conference.
 
 ![PerfAction for JMeter](./assets/Banner.jpg)
